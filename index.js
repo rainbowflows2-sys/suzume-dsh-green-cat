@@ -5,7 +5,7 @@
  * brand slots); this entry owns the live on/off preference so it appears in
  * Settings → General and survives a restart.
  *
- * @module @local/dsh-green-cat
+ * @module @local/suzume-dsh-green-cat
  */
 
 import Schema from './vendor/schemastery.mjs'

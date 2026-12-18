@@ -1,4 +1,4 @@
-# 绿猫助手主题（dsh-green-cat）
+# 绿猫助手主题（suzume-dsh-green-cat）
 
 把 Harness 界面换成青绿配色，并把左上角的图标与名称替换掉。
 
