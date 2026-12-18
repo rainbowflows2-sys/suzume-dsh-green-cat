@@ -1,0 +1,58 @@
+{
+  "name": "@local/dsh-green-cat",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Green interface theme with the cat portrait brand mark and a Settings → General switch.",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets/*.png",
+    "README.md",
+    "vendor/schemastery.mjs",
+    "vendor/cosmokit.mjs",
+    "vendor/schemastery.LICENSE",
+    "vendor/cosmokit.LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "author": "rainbowflows2-sys",
+  "homepage": "https://github.com/rainbowflows2-sys/dsh-green-cat#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rainbowflows2-sys/dsh-green-cat.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rainbowflows2-sys/dsh-green-cat/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "green"
+  ]
+}
